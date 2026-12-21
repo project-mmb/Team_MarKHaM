@@ -1,0 +1,1 @@
+import{h as e,v as t}from"./markham-data-CksG_t-L.js";import{o as n}from"./map-pin-Da4zAtLd.js";var r=t(e(),1);function i(e){let t=n();return r.useCallback(n=>t.navigate({...n,from:n.from??e?.from}),[e?.from,t])}export{i as t};
