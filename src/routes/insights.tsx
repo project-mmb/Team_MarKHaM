@@ -117,7 +117,7 @@ function InsightsPage() {
             src={villa}
             width={1536}
             height={1024}
-            alt="Quiet poolside home surrounded by trees"
+            alt="Garden home in Mochudi, Botswana"
           />
           <div>
             <Sparkles size={24} />
